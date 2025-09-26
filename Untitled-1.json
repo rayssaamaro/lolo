@@ -1,0 +1,40 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": []
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "source": [
+        "## Aula 1"
+      ],
+      "metadata": {
+        "id": "oWwIJdTn3hUW"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "print(\"I Competição de Programação da Start\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "As7u4tl6vASU",
+        "outputId": "1f85debe-4ab6-433e-e49d-88122e1c34d0"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
